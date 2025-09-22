@@ -26,11 +26,9 @@ body {
   cursor: pointer;
   border-top: 4px solid #fff;
   border-bottom: 4px solid #fff;
-
   display: grid;
   grid-template-columns: auto 1fr auto;
   column-gap: 24px;
-  row-gap: 32px;
   align-items: center;
 }
 
@@ -50,13 +48,17 @@ body {
   grid-column: 2 / -1;
   padding-bottom: 16px;
   line-height: 1.6;
+  overflow: hidden;
+  max-height: 0;
+  opacity: 0;
+  transform: translateY(-10px);
+  transition: all 0.3s ease;
 }
 
 .content-box ul {
   color: #868e96;
   margin-left: 16px;
   margin-top: 16px;
-
   display: flex;
   flex-direction: column;
   gap: 12px;
@@ -70,4 +72,11 @@ body {
 .open .number,
 .open .title {
   color: #087f5b;
+}
+.open .content-box {
+  margin: 20px 0 0;
+  opacity: 1;
+  max-height: 500px;
+  transform: translateY(0);
+  padding-bottom: 16px;
 }

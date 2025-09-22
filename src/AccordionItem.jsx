@@ -12,7 +12,7 @@ const AccordionItem = ({ faq, number }) => {
       <p className="number">{number < 9 ? `0${number}` : `${number}`}</p>
       <p className="title">{title}</p>
       <p className="icon">{isOpen ? "-" : "+"}</p>
-      {isOpen && <div className="content-box">{text}</div>}
+      <div className="content-box">{text}</div>
     </div>
   );
 };
