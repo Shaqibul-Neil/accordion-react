@@ -19,7 +19,7 @@ const faqs = [
 function App() {
   return (
     <div>
-      <Accordion />
+      <Accordion faqs={faqs} />
     </div>
   );
 }
